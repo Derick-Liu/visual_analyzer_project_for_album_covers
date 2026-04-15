@@ -1,0 +1,28 @@
+# 虛擬環境
+.venv/
+
+# Python 快取
+__pycache__/
+*.py[cod]
+
+# Jupyter / Python 相關暫存
+.ipynb_checkpoints/
+
+# macOS 系統檔
+.DS_Store
+
+# Windows 系統檔
+Thumbs.db
+
+# VS Code 設定
+.vscode/
+
+# 分析輸出結果
+output/
+
+# 常見環境變數檔
+.env
+.env.*
+
+# 隱藏 images_for_testing
+images/images_for_testing/
